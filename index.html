@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TadvinBashi | Professional Video Editing & Creative Production Studio</title><meta name="description" content="TadvinBashi is an independent creative video studio specializing in corporate and industrial video editing, promotional content, podcast post-production, motion graphics, and AI-assisted video production.">
+<link rel="alternate" hreflang="en" href="index.html"><link rel="alternate" hreflang="fa" href="fa/index.html">
+<meta name="theme-color" content="#151719">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151719;--bg2:#292D31;--acc:#E3262E;--tx:#F5F5F3;--mu:#858B91;--lt:#B8BEC4;--line:#33383d;--hf:Inter,system-ui,sans-serif;--lf:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;line-height:1.8;font-size:16px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,video,iframe{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.w{max-width:1180px;margin:auto;padding:0 22px}
+section{padding:104px 0}
+.k{color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.12em;margin-bottom:14px}
+h1,h2,h3{font-family:var(--hf);letter-spacing:-.035em}
+.logo{font-family:var(--lf)}
+h2{font-size:clamp(30px,4.6vw,52px);line-height:1.2;font-weight:800;margin-bottom:14px}
+.sub{color:var(--lt);max-width:600px;margin-bottom:48px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;font:600 15px inherit;font-family:inherit;border:1px solid var(--tx);color:var(--tx);background:none;cursor:pointer;transition:.25s;letter-spacing:.12em}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.p:hover{background:#c61f26;color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(21,23,25,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.14em}
+.logo:after{content:"";display:inline-block;width:7px;height:7px;background:var(--acc);margin-inline-start:4px}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:var(--lt)}
+nav a{padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a.on{color:var(--tx);border-color:var(--acc)}
+.lang{font-size:13px;font-weight:600;color:var(--mu)}.lang b{color:var(--tx)}.lang a:hover{color:var(--acc)}
+.tg{display:none;background:none;border:1px solid var(--line);color:var(--tx);width:42px;height:42px;font-size:20px;cursor:pointer}
+.rt{display:flex;align-items:center;gap:18px}
+/* hero */
+.hero{min-height:calc(100svh - 68px);display:flex;align-items:center;padding:80px 0;position:relative;
+ background:linear-gradient(90deg,rgba(21,23,25,.92),rgba(21,23,25,.55)),url(assets/hero.jpg) center/cover,
+ radial-gradient(ellipse 60% 70% at 85% 30%,rgba(227,38,46,.28),transparent 70%),
+ repeating-linear-gradient(115deg,#1a1d20 0 2px,#151719 2px 14px)}
+.hero:after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(transparent,var(--bg))}
+.hero .w{position:relative;z-index:1}
+h1{font-size:clamp(42px,9.5vw,120px);line-height:1.12;font-weight:900;letter-spacing:-.035em}
+h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+h1 b{display:inline-block;font-weight:900;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+h1 span+span b{animation-delay:.15s}
+@keyframes up{to{transform:none}}
+.lead{color:var(--lt);font-size:clamp(17px,2vw,21px);max-width:560px;margin:28px 0 36px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+/* reel */
+.vid{position:relative;aspect-ratio:16/9;background:var(--bg2);border:1px solid var(--line);overflow:hidden}
+.vid>*{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;color:var(--lt);background:radial-gradient(ellipse at 50% 120%,rgba(227,38,46,.25),transparent 60%),var(--bg2)}
+.ph small{color:var(--mu);max-width:420px;font-size:14px}
+.play{width:78px;height:78px;border-radius:50%;border:2px solid var(--tx);background:rgba(21,23,25,.5);color:var(--tx);cursor:pointer;display:grid;place-items:center;transition:.25s}
+.play:hover{background:var(--acc);border-color:var(--acc)}
+.play svg{width:26px;height:26px;fill:currentColor;margin-inline-start:4px}
+.posterbox{background-size:cover;background-position:center;display:grid;place-items:center}
+/* work */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line);cursor:pointer;display:flex;align-items:flex-end;padding:26px;text-align:start;color:var(--tx);font-family:inherit;background-size:cover;background-position:center}
+.card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(21,23,25,.92),rgba(21,23,25,.1) 70%);transition:.4s}
+.card .t{position:relative}
+.card h3{font-size:22px;font-weight:700;}
+.card p{color:var(--lt);font-size:14px}
+.card .bd{position:absolute;top:16px;inset-inline-start:16px;font-size:11px;padding:3px 10px;border:1px solid var(--lt);color:var(--lt);background:rgba(21,23,25,.6);letter-spacing:.12em}
+.card:after{content:"";position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--acc);transform:scaleX(0);transition:.35s;transform-origin:left}
+.card:hover:after{transform:scaleX(1)}.card:hover{border-color:#4a5057}
+.g0{background-image:radial-gradient(circle at 70% 30%,rgba(227,38,46,.5),transparent 55%),linear-gradient(135deg,#292D31,#151719)}
+.g1{background-image:radial-gradient(circle at 25% 60%,rgba(184,190,196,.25),transparent 55%),linear-gradient(135deg,#1d2023,#2b2f33)}
+.g2{background-image:radial-gradient(circle at 80% 70%,rgba(227,38,46,.3),transparent 50%),linear-gradient(160deg,#202326,#151719)}
+.g3{background-image:radial-gradient(circle at 40% 30%,rgba(227,38,46,.35),transparent 55%),linear-gradient(200deg,#2b2f33,#151719)}
+/* modal */
+dialog{margin:auto;width:min(960px,94vw);max-height:92vh;overflow:auto;background:var(--bg);color:var(--tx);border:1px solid var(--line);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+.mb{padding:26px}.mb h3{font-size:26px;}.mb .c{color:var(--acc);font-size:13px;margin:4px 0 14px}.mb p{color:var(--lt);margin-bottom:10px}
+.x{position:absolute;top:10px;inset-inline-end:10px;z-index:3;width:40px;height:40px;background:rgba(21,23,25,.8);border:1px solid var(--line);color:var(--tx);font-size:20px;cursor:pointer}
+.x:hover{background:var(--acc)}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.s{grid-column:span 2;background:var(--bg2);border:1px solid var(--line);padding:32px 28px;transition:.3s;position:relative}
+.s:nth-child(n+4){grid-column:span 3}
+.s:hover{transform:translateY(-4px);border-color:var(--acc)}
+.s svg{width:34px;height:34px;stroke:var(--acc);fill:none;stroke-width:1.6;margin-bottom:18px}
+.s h3{font-size:18px;margin-bottom:10px;line-height:1.4}
+.s p{color:var(--lt);font-size:15px}
+/* about */
+.ab{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.ab p{color:var(--lt);margin-bottom:16px}
+.img{aspect-ratio:4/5;border:1px solid var(--line);background:url(assets/about.jpg) center/cover,radial-gradient(circle at 60% 25%,rgba(227,38,46,.35),transparent 55%),repeating-linear-gradient(115deg,#25292d 0 2px,#1a1d20 2px 14px)}
+/* process */
+.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:0;list-style:none}
+.pr li{border-top:2px solid var(--line);padding:26px 22px 0 0;padding-inline:0 26px;position:relative}
+.pr li:before{content:"";position:absolute;top:-2px;inset-inline-start:0;width:48px;height:2px;background:var(--acc)}
+.pr b{color:var(--acc);font-size:15px;letter-spacing:.12em}
+.pr h3{font-size:19px;margin:6px 0 8px;}.pr p{color:var(--lt);font-size:15px}
+/* contact */
+.ct{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+.ch{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.ib{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid var(--line);background:var(--bg2);font-size:14px;font-weight:600;transition:.25s}
+.ib svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7}
+.ib:hover{border-color:var(--acc);color:var(--acc);background:#1d2023}
+.em{display:inline-block;margin-bottom:22px;border-bottom:1px solid var(--acc);padding-bottom:2px;direction:ltr}
+.rem{border-inline-start:3px solid var(--acc);padding:6px 18px;color:var(--lt);font-size:14.5px}
+.rem b{display:block;color:var(--tx);font-size:13px;letter-spacing:.12em;margin-bottom:4px}
+form{background:var(--bg2);padding:32px;border:1px solid var(--line)}
+label{display:block;font-size:13px;color:var(--lt);margin:16px 0 6px}label:first-child{margin-top:0}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--tx);padding:13px 14px;font:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc)}
+textarea{min-height:130px;resize:vertical}
+form .btn{width:100%;margin-top:24px}
+.hp{position:absolute;left:-9999px}
+#msg{margin-top:16px;font-size:14px;min-height:22px}#msg.ok{color:#7bd88f}#msg.er{color:#ff7a80}
+footer{border-top:1px solid var(--line);padding:44px 0 30px}
+.ft{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.ft ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:var(--lt);margin:10px 0}
+.ft a:hover{color:var(--acc)}.ft p{color:var(--mu);font-size:14px}
+.fs{display:flex;gap:10px;margin-top:10px}.fs .ib{padding:10px}.fs .ib span{display:none}
+.cp{border-top:1px solid var(--line);margin-top:30px;padding-top:20px;color:var(--mu);font-size:12px;letter-spacing:.12em}
+.rv{opacity:0;transform:translateY(18px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ section{padding:72px 0}
+ .tg{display:block}nav{position:absolute;top:68px;inset-inline:0;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+ nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px 16px}nav li a{display:block;padding:12px 0}
+ .grid,.ab,.ct{grid-template-columns:1fr}.ab{gap:32px}.img{aspect-ratio:16/10}
+ .svc{grid-template-columns:1fr}.s,.s:nth-child(n+4){grid-column:auto}
+ .pr{grid-template-columns:1fr}.pr li{border-top:0;border-inline-start:2px solid var(--line);padding:0 24px 30px;}
+ .pr li:before{top:0;width:2px;height:48px;inset-inline-start:-2px}
+ .card{padding:20px}form{padding:22px}.ct{gap:36px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}h1 b{transform:none}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="w nav">
+<a class="logo" href="#home">TADVINBASHI</a>
+<nav id="nv"><ul><li><a href="#home">Home</a></li><li><a href="#work">Portfolio</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div class="rt"><a class="lang" href="fa/index.html" hreflang="fa" aria-label="فارسی"><b>EN</b> / FA</a><button class="tg" id="tg" aria-label="Menu" aria-expanded="false">☰</button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="w">
+<p class="k">INDEPENDENT CREATIVE VIDEO STUDIO</p>
+<h1><span><b>We create</b></span><span><b>visual stories.</b></span></h1>
+<p class="lead">From concept to final frame, we transform ideas into powerful visual experiences.</p>
+<div class="cta"><a class="btn p" href="#work">VIEW OUR WORK</a><a class="btn" href="#contact">START A PROJECT</a></div>
+</div></section>
+<section id="reel" style="padding-top:60px"><div class="w rv">
+<p class="k">SHOWREEL</p><h2>Selected visuals</h2><div style="height:20px"></div>
+<div class="vid" id="reelbox"></div></div></section>
+<section id="work" style="background:#101214"><div class="w rv">
+<p class="k">PORTFOLIO</p><h2>Selected work</h2><p class="sub">A selection of visual projects, editing styles, and creative production experiences.</p>
+<div class="grid" id="grid"></div></div></section>
+<section id="services"><div class="w rv">
+<p class="k">SERVICES</p><h2>What we do</h2><p class="sub">Creative post-production and visual storytelling for brands, businesses, creators, and organizations.</p>
+<div class="svc"><div class="s"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12"/><path d="M8 7V4h8v3M3 12h18"/></svg><h3>Corporate & Industrial Video Editing</h3><p>Professional editing for corporate presentations, industrial companies, manufacturing facilities, internal communications, and brand storytelling.</p></div><div class="s"><svg viewBox="0 0 24 24"><path d="M3 11l12-6v14L3 13zM15 8c3 0 5 2 5 4s-2 4-5 4"/></svg><h3>Promotional Video Production</h3><p>Engaging promotional videos designed to communicate brand identity, showcase products, and capture audience attention.</p></div><div class="s"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><h3>Podcast & Interview Editing</h3><p>Professional long-form podcast editing, interview editing, multicamera synchronization, audio enhancement, subtitles, and social media cutdowns.</p></div><div class="s"><svg viewBox="0 0 24 24"><path d="M4 18 10 6l4 8 2-4 4 8M3 20h18"/></svg><h3>Motion Graphics</h3><p>Dynamic titles, animated typography, visual transitions, branded graphics, and motion design elements.</p></div><div class="s"><svg viewBox="0 0 24 24"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM19 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><h3>AI-Assisted Video Production</h3><p>AI-assisted visual production, image animation, cinematic scene creation, creative visual development, and AI-enhanced post-production.</p></div></div></div></section>
+<section id="about" style="background:#101214"><div class="w ab rv">
+<div><p class="k">ABOUT</p><h2>About TadvinBashi</h2><p>TadvinBashi is an independent creative video studio focused on professional editing, visual storytelling, and modern post-production.</p><p>We combine creative thinking, cinematic techniques, and emerging technologies to transform raw footage and ideas into meaningful visual experiences.</p><p>Our approach is built around attention to detail, clear communication, and delivering work that serves each project's purpose.</p><p>We collaborate remotely with businesses, brands, creators, and organizations worldwide.</p></div><div class="img" role="img" aria-label="TadvinBashi studio"></div></div></section>
+<section id="process"><div class="w rv">
+<p class="k">PROCESS</p><h2>How we work</h2><div style="height:34px"></div>
+<ol class="pr"><li><b>STEP 01</b><h3>Discovery</h3><p>We receive your project brief, goals, references, and raw materials.</p></li><li><b>STEP 02</b><h3>Planning</h3><p>We review the materials and define the editing direction, visual approach, and production requirements.</p></li><li><b>STEP 03</b><h3>Production</h3><p>We edit, design, refine, and develop the video according to the agreed direction.</p></li><li><b>STEP 04</b><h3>Delivery</h3><p>We deliver the final approved files in the required formats.</p></li></ol></div></section>
+<section id="contact" style="background:#101214"><div class="w ct rv">
+<div><p class="k">CONTACT</p><h2>Let's create something great.</h2><p class="sub" style="margin-bottom:22px">Have a project in mind? Tell us about it. We'd love to hear from you.</p>
+<a class="em" id="em" href="#"></a>
+<div class="ch" id="chan"></div>
+<div class="rem"><b>100% remote collaboration</b>Clients provide the footage, images, logos, text, audio, and other project materials digitally. TadvinBashi handles editing and post-production remotely.</div></div>
+<form id="fm" novalidate>
+<label for="n">Full Name</label><input id="n" name="name" autocomplete="name" required>
+<label for="e">Email Address</label><input id="e" name="email" type="email" autocomplete="email" required style="direction:ltr;text-align:start">
+<label for="t">Project Type</label><select id="t" name="project_type"><option>Corporate / Industrial Video</option><option>Promotional Video</option><option>Podcast Editing</option><option>Motion Graphics</option><option>AI Video Production</option><option>Other</option></select>
+<label for="d">Project Description</label><textarea id="d" name="message" required></textarea>
+<input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn p" id="sb" type="submit">SEND PROJECT INQUIRY</button><p id="msg" role="status"></p>
+</form></div></section>
+</main>
+<footer><div class="w"><div class="ft">
+<div><a class="logo" href="#home">TADVINBASHI</a><p style="margin-top:6px">Independent Creative Video Studio</p><div class="fs" id="fsoc"></div></div>
+<div><ul><li><a href="#home">Home</a></li><li><a href="#work">Portfolio</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul><a class="em" id="em2" href="#" style="margin:0"></a></div></div>
+<p class="cp">© 2026 TADVINBASHI. ALL RIGHTS RESERVED.</p></div></footer>
+<dialog id="dl"><button class="x" id="dx" aria-label="Close">✕</button><div id="dv"></div></dialog>
+<script src="data.js"></script>
+<script>
+var L="en",B="",S=window.SITE,I={"whatsapp": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 21l1.7-4.9A9 9 0 1 1 8 19.4z\"/><path d=\"M9 8.5c.4 2.6 2.7 5 6 6l1.2-1.3-2-1-.9.8c-1-.5-2-1.4-2.5-2.5l.8-.9-1-2z\" fill=\"currentColor\" stroke=\"none\"/></svg>", "telegram": "<svg viewBox=\"0 0 24 24\"><path d=\"M21.5 3.8 2.8 11c-.8.3-.8.9 0 1.1l4.8 1.5 1.8 5.5c.2.6.4.7.9.2l2.5-2.4 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.4-1.7-1.4-1.2zM8 13.3l9.5-6-7.3 7.1z\"/></svg>", "instagram": "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.3\" cy=\"6.7\" r=\".8\" fill=\"currentColor\"/></svg>", "linkedin": "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M8 10v7M8 7v.1M12 17v-7M12 13c0-2 1.5-3 3-3s2 1 2 3v4\"/></svg>", "youtube": "<svg viewBox=\"0 0 24 24\"><rect x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"4\"/><path d=\"M10 9.5v5l4.5-2.5z\" fill=\"currentColor\"/></svg>", "vimeo": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 9c3-3 4-2 5 1l1.5 6c1 2 2 2 4-.5 2.500-3 3-5.500 1-5.500-1 0-2 .5-2 .5 1-3.500 6-4 6 0 0 3-3 7-5 9s-4 1-5-2L6.500 10c-.5-1.500-2-1.500-3.500-.5z\"/></svg>"},N={"whatsapp": "WhatsApp", "telegram": "Telegram", "instagram": "Instagram", "linkedin": "LinkedIn", "youtube": "YouTube", "vimeo": "Vimeo"},M={"ok": "Thank you. Your inquiry was sent successfully. We will reply by email.", "er": "Sorry, the message could not be sent. Please email us directly.", "inv": "Please fill in all fields with a valid email address.", "nocfg": "The contact form is not connected yet. Please email us directly.", "sending": "Sending…"};
+var $=function(i){return document.getElementById(i)};
+// links
+$("em").textContent=$("em2").textContent=S.email;$("em").href=$("em2").href="mailto:"+S.email;
+function soc(box,lab){Object.keys(N).forEach(function(k){var u=S.social[k];if(!u)return;
+ var a=document.createElement("a");a.className="ib";a.href=u;a.target="_blank";a.rel="noopener";a.setAttribute("aria-label",N[k]);
+ a.innerHTML=I[k]+"<span>"+N[k]+"</span>";box.appendChild(a)})}
+soc($("chan"));soc($("fsoc"));
+// video
+function embed(u,poster){var y=u.match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/),v=u.match(/vimeo\.com\/(\d+)/);
+ if(y)return '<iframe src="https://www.youtube-nocookie.com/embed/'+y[1]+'?autoplay=1" allow="autoplay;fullscreen" allowfullscreen title="Video"></iframe>';
+ if(v)return '<iframe src="https://player.vimeo.com/video/'+v[1]+'?autoplay=1" allow="autoplay;fullscreen" allowfullscreen title="Video"></iframe>';
+ return '<video src="'+u+'" controls autoplay playsinline '+(poster?'poster="'+poster+'"':'')+'></video>'}
+function player(box,src,poster,ph,hint){
+ if(!src){box.innerHTML='<div class="ph"><b>'+ph+'</b><small>'+hint+'</small></div>';return}
+ box.innerHTML='<div class="posterbox"'+(poster?' style="background-image:url('+B+poster+')"':'')+'><button class="play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></button></div>';
+ box.querySelector(".play").onclick=function(){box.innerHTML=embed(/^https?:/.test(src)?src:B+src,poster?B+poster:"")}}
+player($("reelbox"),S.showreel.src,S.showreel.poster,"Showreel coming soon","Upload the final showreel to assets/ and set its path in data.js.");
+// portfolio
+var dl=$("dl"),G=$("grid");
+S.projects.forEach(function(p,i){var b=document.createElement("button");b.className="card g"+(i%4);b.type="button";
+ if(p.thumb)b.style.backgroundImage="url("+B+p.thumb+")";
+ b.innerHTML=(p.real?"":'<span class="bd">CONCEPT</span>')+'<span class="t"><h3>'+p.title[L]+'</h3><p>'+p.cat[L]+'</p></span>';
+ b.onclick=function(){$("dv").innerHTML='<div class="vid" id="pv"></div><div class="mb"><h3>'+p.title[L]+'</h3><div class="c">'+p.cat[L]+'</div><p>'+p.desc[L]+'</p>'+(p.details[L]?'<p>'+p.details[L]+'</p>':'')+(p.credits[L]?'<p>'+p.credits[L]+'</p>':'')+'</div>';
+  player($("pv"),p.video,p.thumb,"Project video coming soon.","");dl.showModal()};G.appendChild(b)});
+$("dx").onclick=function(){dl.close();$("dv").innerHTML=""};
+dl.addEventListener("click",function(e){if(e.target===dl){dl.close();$("dv").innerHTML=""}});
+// nav
+$("tg").onclick=function(){var o=$("nv").classList.toggle("open");this.setAttribute("aria-expanded",o)};
+document.querySelectorAll("nav a").forEach(function(a){a.onclick=function(){$("nv").classList.remove("open")}});
+var secs=["home","work","services","about","contact"].map($);
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"}).observe&&secs.forEach(function(s){});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.08});
+document.querySelectorAll(".rv").forEach(function(r){io.observe(r)});
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})})},{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(function(s){so.observe(s)});
+// form
+$("fm").onsubmit=function(ev){ev.preventDefault();var m=$("msg"),f=this;m.className="";
+ if(!f.name.value.trim()||!f.message.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())){m.className="er";m.textContent=M.inv;return}
+ if(!S.formEndpoint){m.className="er";m.textContent=M.nocfg;return}
+ $("sb").disabled=true;m.textContent=M.sending;
+ fetch(S.formEndpoint,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(function(r){
+  if(!r.ok)throw 0;m.className="ok";m.textContent=M.ok;f.reset()}).catch(function(){m.className="er";m.textContent=M.er}).then(function(){$("sb").disabled=false})};
+</script></body></html>
